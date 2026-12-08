@@ -163,5 +163,43 @@
     "logo": "#087e75",
     "glow": "#5dbfac",
     "button": "#087e75"
+  },
+  {
+    "id": "metamorph-origin",
+    "name": "METAMORPH ORIGIN",
+    "mark": "O",
+    "status": "개발 중 · Alpha",
+    "description": "실시간 생존 액션. 장비 성장과 스킬 변질을 조합해 캐릭터마다 다른 전투 빌드를 완성하는 배틀로얄.",
+    "tags": [
+      "생존 액션",
+      "배틀로얄",
+      "성장",
+      "PWA"
+    ],
+    "live": "https://epicenterguy.github.io/mobile-battle-game/metamorph/",
+    "repo": "https://github.com/EpicenterGUY/mobile-battle-game/tree/main/metamorph",
+    "version": "0.10.67.0 (등록 기준)",
+    "logo": "linear-gradient(145deg,#22b5ad,#3156bd)",
+    "glow": "#53d9cc",
+    "button": "linear-gradient(135deg,#168b8d,#385bbb)"
+  },
+  {
+    "id": "metamorph-breach",
+    "name": "METAMORPH : BREACH",
+    "mark": "B",
+    "status": "개발 중 · Field Test",
+    "description": "70인 캐릭터 로스터를 갖춘 횡스크롤 전술 히어로 액션. 개인전·협동전과 고유 스킬, 무기 및 전투 모션을 경험할 수 있다.",
+    "tags": [
+      "히어로 액션",
+      "전술",
+      "협동전",
+      "PWA"
+    ],
+    "live": "https://epicenterguy.github.io/mobile-battle-game/breach/",
+    "repo": "https://github.com/EpicenterGUY/mobile-battle-game/tree/main/breach",
+    "version": "B299 (등록 기준)",
+    "logo": "linear-gradient(145deg,#c68045,#923d54)",
+    "glow": "#ffab74",
+    "button": "linear-gradient(135deg,#b86c37,#9e4257)"
   }
 ]
